@@ -4,7 +4,7 @@
 
 ### I'm an AI product manager in ICT.
 
-I'm still figuring out what an AI product manager is supposed to do, especially when the product isn't even consumer-facing.
+I'm still figuring out what an AI product manager is supposed to do, especially when the product isn't even consumer-facing. At least I still have a job.
 
 My AI degree prepared me for a career in coding. My coding skills convinced me to find a job that involved less of it. **I still write code.**
 
