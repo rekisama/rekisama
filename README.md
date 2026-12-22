@@ -1,14 +1,12 @@
 # Rekisama
 
-*Same handle since high school, according to my email address.*
+*Borrowed from a Japanese light novel I read as a kid. Part of my email address since high school.*
 
-I'm an AI product manager in ICT. I write code under duress.
+I'm an AI product manager in ICT. I write code under duress. Apparently, we all do now.
 
 I majored in AI at Wuhan University because it sounded slightly cooler than software engineering. A lot has happened since then. I'm still not sure skipping grad school was the right call.
 
 You know, I'm something of a Xiaohongshu influencer myself.
-
-I'm on GitHub for much the same reason I chose AI: to look a little cooler.
 
 ### Current Research Interests
 
