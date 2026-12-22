@@ -1,4 +1,4 @@
-# Graxier
+# rekisama
 
 AI Product Manager. Writes code under duress.
 
