@@ -11,7 +11,7 @@ Unfortunately, we have AI now.
 
 I majored in AI at Wuhan University because it sounded slightly cooler than software engineering. A lot has happened since then. I'm still not sure skipping grad school was the right call.
 
-You know, I'm something of a Xiaohongshu influencer myself.
+Outside of work, I guess I have one claim to fame. You know, I'm something of a Xiaohongshu influencer myself.
 
 ### Current Research Interests
 
