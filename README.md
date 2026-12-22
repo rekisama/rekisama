@@ -1,19 +1,15 @@
 # Rekisama
 
-AI Product Manager. Writes code under duress.
+*Same handle since high school, according to my email address.*
 
-I got the name Rekisama from a Japanese light novel I read as a kid. I've been using it in my email address since high school.
+I'm an AI product manager in ICT. I write code under duress.
 
-B.Eng. in Artificial Intelligence, Wuhan University.  
-I'm still not sure whether skipping grad school was the right call.
+I majored in AI at Wuhan University because it sounded slightly cooler than software engineering. A lot has happened since then. I'm still not sure skipping grad school was the right call.
 
-I chose AI because it sounded slightly cooler than Software Engineering. A lot has happened since then.
-
-Currently working in the ICT industry.  
 You know, I'm something of a Xiaohongshu influencer myself.
 
-I'm here to look a little cooler.
+I'm on GitHub for much the same reason I chose AI: to look a little cooler.
 
-#### Current Research Interests
+### Current Research Interests
 
 Final Fantasy XIV · Monster Hunter · HELLDIVERS 2 · Slay the Spire 2
